@@ -588,6 +588,7 @@
 	masquerade_violating = TRUE
 	obj_flags = NONE
 	serial_type = "SA"
+	var/rof = 0.2333 SECONDS //350 RPM
 
 /obj/item/ammo_box/magazine/darkpackthompson
 	name = "tommy gun magazine (.45 ACP)"
