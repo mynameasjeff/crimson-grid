@@ -470,8 +470,7 @@
 	w_class = WEIGHT_CLASS_BULKY
 	weapon_weight = WEAPON_MEDIUM
 	accepted_magazine_type = /obj/item/ammo_box/magazine/darkpack556
-	burst_size = 2
-	fire_delay = 2
+	burst_size = 1
 	recoil = 5
 	spread = 4
 	bolt_type = BOLT_TYPE_LOCKING
@@ -480,6 +479,7 @@
 	fire_sound = 'modular_darkpack/modules/deprecated/sounds/rifle.ogg'
 	masquerade_violating = TRUE
 	serial_type = "CAR"
+	var/rof = 0.2333 SECONDS //350 RPM
 
 /obj/item/gun/ballistic/automatic/darkpack/huntrifle
 	name = "hunting rifle"
